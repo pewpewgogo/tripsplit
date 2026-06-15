@@ -25,6 +25,17 @@ For local development with auto-rebuild:
 npm run dev
 ```
 
+### Testing
+
+```bash
+npm test          # vitest: BotSpec gate + programmatic advanced tests
+npm run test:gate # platform GATE verdict (tests/specs.json)
+```
+
+- **`tests/specs.json`** — declarative dialog specs ([telegram-test-specs](https://github.com/agntdev/skills))
+- **`tests/*.test.ts`** — programmatic tests for settle DM flow, API failures, ledger ([telegram-test-advanced](https://github.com/agntdev/skills/pull/4))
+- **`tests/commands.json`** — empty `[]` (button-only bot; no slash-command coverage)
+
 ## Environment
 
 | Variable | Default | Description |
